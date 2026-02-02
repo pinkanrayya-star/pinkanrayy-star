@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keripik Usus - Company Profile</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #ff9800, #ff5722);
+      color: rgb(255, 255, 255);
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+      background: white;
+    }
+
+    header h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 16px;
+    }
+
+    nav {
+      background: #333;
+      padding: 10px 0;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav ul li {
+      margin: 5px 15px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav ul li a:hover {
+      color: #ff9800;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+      background: white;
+      margin-top: 20px;
+      border-radius: 10px;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #ff5722;
+    }
+
+    .visi-misi ul {
+      margin-left: 20px;
+    }
+
+    .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .portfolio div {
+      background: #ffebcd;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .rating {
+      text-align: center;
+      font-size: 24px;
+      color: gold;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+
+    footer p {
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Cover -->
+  <header>
+    <svg width="100" height="100" viewBox="0 0 100 100" style="margin-bottom:15px;">
+  <circle cx="50" cy="50" r="48" fill="white" />
+  <circle cx="50" cy="50" r="44" fill="#ff9800" />
+  
+  <!-- Ikon keripik -->
+  <path d="M30 55 Q50 30 70 55" fill="none" stroke="white" stroke-width="4"/>
+  <path d="M32 60 Q50 40 68 60" fill="none" stroke="white" stroke-width="3"/>
+
+  <!-- Teks -->
+  <text x="50" y="78" text-anchor="middle" fill="white"
+        font-size="14" font-weight="bold" font-family="Arial">
+    KU
+  </text>
+</svg>
+
+    <h1>Keripik Usus</h1>
+    <p>Gurih • Renyah • Nikmat</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#about">Tentang Kami</a></li>
+      <li><a href="#visi">Visi & Misi</a></li>
+      <li><a href="#portfolio">Portofolio</a></li>
+      <li><a href="#contact">Kontak</a></li>
+      <li><a href="#review">Review</a></li>
+    </ul>
+  </nav>
+
+  <!-- About Us -->
+  <section id="about">
+    <h2>Tentang Kami</h2>
+    <p>
+      Keripik Usus adalah usaha kuliner yang bergerak di bidang makanan ringan
+      dengan cita rasa khas dan kualitas terbaik. Kami mengolah bahan pilihan
+      dengan proses higienis untuk menghasilkan keripik usus yang renyah dan lezat.
+    </p>
+  </section>
+
+  <!-- Visi & Misi -->
+  <section id="visi" class="visi-misi">
+    <h2>Visi & Misi</h2>
+    <h3>Visi</h3>
+    <p>Menjadi produk keripik usus favorit masyarakat Indonesia.</p>
+    <h3>Misi</h3>
+    <ul>
+      <li>Mengutamakan kualitas dan rasa.</li>
+      <li>Memberikan pelayanan terbaik kepada pelanggan.</li>
+      <li>Terus berinovasi dalam produk dan kemasan.</li>
+    </ul>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio">
+    <h2>Portofolio</h2>
+    <div class="portfolio">
+
+  <!-- Original -->
+  <div>
+    <svg viewBox="0 0 200 150" width="100%">
+      <rect width="200" height="150" rx="15" fill="#fff3e0"/>
+      <path d="M40 90 C70 30, 110 150, 150 70"
+            stroke="#f57c00" stroke-width="8"
+            fill="none" stroke-linecap="round"/>
+      <text x="100" y="135" text-anchor="middle"
+            font-size="14" font-weight="bold" fill="#bf360c">
+        Original
+      </text>
+    </svg>
+  </div>
+
+  <!-- Pedas -->
+  <div>
+    <svg viewBox="0 0 200 150" width="100%">
+      <rect width="200" height="150" rx="15" fill="#ffebee"/>
+      <path d="M40 90 C70 30, 110 150, 150 70"
+            stroke="#d32f2f" stroke-width="8"
+            fill="none" stroke-linecap="round"/>
+      <!-- Icon api -->
+      <path d="M100 40 C90 60, 110 60, 100 80
+               C120 65, 120 45, 100 40Z"
+            fill="#ff5252"/>
+      <text x="100" y="135" text-anchor="middle"
+            font-size="14" font-weight="bold" fill="#b71c1c">
+        Pedas 🔥
+      </text>
+    </svg>
+  </div>
+
+  <!-- Kemasan 250g -->
+  <div>
+    <svg viewBox="0 0 200 150" width="100%">
+      <rect width="200" height="150" rx="15" fill="#e3f2fd"/>
+      <rect x="70" y="30" width="60" height="80" rx="8"
+            fill="#ff9800"/>
+      <text x="100" y="75" text-anchor="middle"
+            font-size="14" fill="white" font-weight="bold">
+        250g
+      </text>
+      <text x="100" y="135" text-anchor="middle"
+            font-size="14" font-weight="bold" fill="#0d47a1">
+        Kemasan 250 Gram
+      </text>
+    </svg>
+  </div>
+
+  <!-- Kemasan 500g -->
+  <div>
+    <svg viewBox="0 0 200 150" width="100%">
+      <rect width="200" height="150" rx="15" fill="#ede7f6"/>
+      <rect x="60" y="25" width="80" height="90" rx="10"
+            fill="#ff5722"/>
+      <text x="100" y="80" text-anchor="middle"
+            font-size="14" fill="white" font-weight="bold">
+        500g
+      </text>
+      <text x="100" y="135" text-anchor="middle"
+            font-size="14" font-weight="bold" fill="#311b92">
+        Kemasan 500 Gram
+      </text>
+    </svg>
+  </div>
+
+</div>
+
+      <div>Produk Original</div>
+      <div>Produk Pedas</div>
+      <div>Kemasan 250g</div>
+      <div>Kemasan 500g</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Kontak Kami</h2>
+    <p>📍 Alamat: Indonesia</p>
+    <p>📞 Telepon: 08xxxxxxxxxx</p>
+    <p>📧 Email: keripikusus@email.com</p>
+  </section>
+
+  <!-- Review / Rating -->
+  <section id="review">
+    <h2>Review Pelanggan</h2>
+    <div class="rating">★★★★★</div>
+    <p style="text-align:center;">Rating 5.0 dari pelanggan setia kami</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Keripik Usus. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
